@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "harley-davidson",
+  "brand": "Harley-Davidson",
+  "modelCount": 41,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Cruiser": [
+      "Breakout",
+      "Deluxe",
+      "Fat Bob",
+      "Fat Boy",
+      "Forty-Eight",
+      "Heritage Classic",
+      "Iron 883",
+      "Iron 1200",
+      "Low Rider",
+      "Low Rider S",
+      "Low Rider ST",
+      "Night Rod Special",
+      "Nightster",
+      "Nightster Special",
+      "Seventy-Two",
+      "Slim",
+      "Softail Standard",
+      "Sportster 1200",
+      "Sportster S",
+      "Street 500",
+      "Street 750",
+      "Street Bob",
+      "Street Rod",
+      "V-Rod"
+    ],
+    "Touring": [
+      "CVO Road Glide",
+      "CVO Street Glide",
+      "Electra Glide",
+      "Road Glide",
+      "Road Glide Special",
+      "Road King",
+      "Road King Special",
+      "Street Glide",
+      "Street Glide Special",
+      "Ultra Limited"
+    ],
+    "Adventure": [
+      "Pan America 1250",
+      "Pan America 1250 Special"
+    ],
+    "Naked": [
+      "X350",
+      "X500"
+    ],
+    "Other": [
+      "Freewheeler",
+      "LiveWire",
+      "Tri Glide Ultra"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "benelli",
+  "brand": "Benelli",
+  "modelCount": 26,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "TRK 251",
+      "TRK 502",
+      "TRK 502X",
+      "TRK 702",
+      "TRK 702X"
+    ],
+    "Naked": [
+      "302S",
+      "752S",
+      "BN 302",
+      "BN 600",
+      "TNT 125",
+      "TNT 135",
+      "TNT 150",
+      "TNT 250",
+      "TNT 300",
+      "TNT 600"
+    ],
+    "Sport": [
+      "302R"
+    ],
+    "Classic": [
+      "Imperiale 400",
+      "Leoncino 250",
+      "Leoncino 500",
+      "Leoncino 500 Trail",
+      "Leoncino 800",
+      "Leoncino 800 Trail",
+      "Motobi 200 EVO"
+    ],
+    "Cruiser": [
+      "502C"
+    ],
+    "Scooter": [
+      "Panarea 125",
+      "VZ 125i"
+    ]
+  }
+}

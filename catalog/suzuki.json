@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "suzuki",
+  "brand": "Suzuki",
+  "modelCount": 85,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "V-Strom 250",
+      "V-Strom 250 SX",
+      "V-Strom 650",
+      "V-Strom 650XT",
+      "V-Strom 800",
+      "V-Strom 800DE",
+      "V-Strom 1000",
+      "V-Strom 1050",
+      "V-Strom 1050DE"
+    ],
+    "Naked": [
+      "B-King",
+      "Bandit 650",
+      "Bandit 1250",
+      "Gixxer 150",
+      "Gixxer 155",
+      "Gixxer 250",
+      "Gladius 650",
+      "GSX-8S",
+      "GSX-S125",
+      "GSX-S150",
+      "GSX-S750",
+      "GSX-S950",
+      "GSX-S1000",
+      "Inazuma 250",
+      "SV650"
+    ],
+    "Sport": [
+      "Gixxer SF 150",
+      "Gixxer SF 250",
+      "GSX-8R",
+      "GSX-R125",
+      "GSX-R150",
+      "GSX-R600",
+      "GSX-R750",
+      "GSX-R1000",
+      "GSX-R1000R",
+      "GSX250R",
+      "Hayabusa"
+    ],
+    "Touring": [
+      "GSX-S1000F",
+      "GSX-S1000GT",
+      "GSX-S1000GX",
+      "GSX1250FA",
+      "Katana"
+    ],
+    "Cruiser": [
+      "Boulevard C50",
+      "Boulevard C90",
+      "Boulevard M50",
+      "Boulevard M109R",
+      "Intruder 150",
+      "Intruder 400"
+    ],
+    "Scooter": [
+      "Access 125",
+      "Address 110",
+      "Address 125",
+      "Avenis 125",
+      "Burgman 200",
+      "Burgman 400",
+      "Burgman 650",
+      "Burgman Street 125",
+      "Burgman Street 125 EX",
+      "Lets",
+      "NEX II",
+      "Skydrive 125",
+      "Skydrive Crossover",
+      "Skydrive Sport",
+      "Swish 125"
+    ],
+    "Underbone": [
+      "Fury 125",
+      "Raider J 110",
+      "Raider J 115",
+      "Raider J Crossover",
+      "Raider R150",
+      "Raider R150 FI",
+      "Satria F150",
+      "Shogun 125",
+      "Smash 115",
+      "Smash 115 FI",
+      "Smash 125"
+    ],
+    "Standard": [
+      "AX4",
+      "GD110",
+      "GSX125"
+    ],
+    "Off-road": [
+      "DR-Z4S",
+      "DR-Z4SM",
+      "DR-Z125",
+      "DR-Z400S",
+      "DR-Z400SM",
+      "DR200S",
+      "DR650SE",
+      "RM-Z250",
+      "RM-Z450",
+      "RM85"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "fantic",
+  "brand": "Fantic",
+  "modelCount": 21,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Classic": [
+      "Caballero Deluxe 125",
+      "Caballero Deluxe 500",
+      "Caballero Deluxe 700",
+      "Caballero Scrambler 125",
+      "Caballero Scrambler 250",
+      "Caballero Scrambler 500",
+      "Caballero Scrambler 700"
+    ],
+    "Adventure": [
+      "Caballero Rally 125",
+      "Caballero Rally 500",
+      "Caballero Travel 700"
+    ],
+    "Naked": [
+      "Stealth 125",
+      "Stealth 500"
+    ],
+    "Off-road": [
+      "XE 50",
+      "XE 125",
+      "XE 300",
+      "XEF 125",
+      "XEF 250 Trail",
+      "XEF 310",
+      "XEF 450",
+      "XM 50",
+      "XMF 125"
+    ]
+  }
+}

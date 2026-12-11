@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "ktm",
+  "brand": "KTM",
+  "modelCount": 56,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "250 Adventure",
+      "390 Adventure",
+      "390 Adventure R",
+      "390 Adventure X",
+      "640 Adventure",
+      "690 Enduro R",
+      "790 Adventure",
+      "790 Adventure R",
+      "890 Adventure",
+      "890 Adventure R",
+      "990 Adventure",
+      "1050 Adventure",
+      "1090 Adventure",
+      "1190 Adventure",
+      "1290 Super Adventure",
+      "1290 Super Adventure R",
+      "1290 Super Adventure S",
+      "1390 Super Adventure R",
+      "1390 Super Adventure S"
+    ],
+    "Naked": [
+      "125 Duke",
+      "200 Duke",
+      "250 Duke",
+      "390 Duke",
+      "690 Duke",
+      "790 Duke",
+      "890 Duke",
+      "890 Duke R",
+      "990 Duke",
+      "1290 Super Duke R",
+      "1390 Super Duke R"
+    ],
+    "Sport": [
+      "1190 RC8",
+      "1190 RC8 R",
+      "RC 8C",
+      "RC 125",
+      "RC 200",
+      "RC 250",
+      "RC 390"
+    ],
+    "Touring": [
+      "1290 Super Duke GT",
+      "1390 Super Duke GT"
+    ],
+    "Off-road": [
+      "50 SX",
+      "65 SX",
+      "85 SX",
+      "125 SX",
+      "150 EXC",
+      "150 SX",
+      "250 EXC",
+      "250 EXC-F",
+      "250 SX",
+      "250 SX-F",
+      "300 EXC",
+      "350 EXC-F",
+      "350 SX-F",
+      "450 EXC-F",
+      "450 SX-F",
+      "500 EXC-F",
+      "690 SMC R"
+    ]
+  }
+}

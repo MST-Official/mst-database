@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandCount": 28,
+  "modelCount": 1173,
+  "brands": [
+    {
+      "id": "aprilia",
+      "name": "Aprilia",
+      "modelCount": 23,
+      "catalogPath": "catalog/aprilia.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "bajaj",
+      "name": "Bajaj",
+      "modelCount": 32,
+      "catalogPath": "catalog/bajaj.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "benelli",
+      "name": "Benelli",
+      "modelCount": 26,
+      "catalogPath": "catalog/benelli.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "bmw-motorrad",
+      "name": "BMW Motorrad",
+      "modelCount": 60,
+      "catalogPath": "catalog/bmw-motorrad.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "cfmoto",
+      "name": "CFMOTO",
+      "modelCount": 29,
+      "catalogPath": "catalog/cfmoto.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "ducati",
+      "name": "Ducati",
+      "modelCount": 51,
+      "catalogPath": "catalog/ducati.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "fantic",
+      "name": "Fantic",
+      "modelCount": 21,
+      "catalogPath": "catalog/fantic.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "harley-davidson",
+      "name": "Harley-Davidson",
+      "modelCount": 41,
+      "catalogPath": "catalog/harley-davidson.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "honda",
+      "name": "Honda",
+      "modelCount": 141,
+      "catalogPath": "catalog/honda.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "husqvarna",
+      "name": "Husqvarna",
+      "modelCount": 32,
+      "catalogPath": "catalog/husqvarna.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "kawasaki",
+      "name": "Kawasaki",
+      "modelCount": 90,
+      "catalogPath": "catalog/kawasaki.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "keeway",
+      "name": "Keeway",
+      "modelCount": 33,
+      "catalogPath": "catalog/keeway.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "kove",
+      "name": "Kove",
+      "modelCount": 11,
+      "catalogPath": "catalog/kove.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "ktm",
+      "name": "KTM",
+      "modelCount": 56,
+      "catalogPath": "catalog/ktm.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "kymco",
+      "name": "Kymco",
+      "modelCount": 34,
+      "catalogPath": "catalog/kymco.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "moto-guzzi",
+      "name": "Moto Guzzi",
+      "modelCount": 22,
+      "catalogPath": "catalog/moto-guzzi.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "motorstar",
+      "name": "MotorStar",
+      "modelCount": 25,
+      "catalogPath": "catalog/motorstar.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "qjmotor",
+      "name": "QJMotor",
+      "modelCount": 26,
+      "catalogPath": "catalog/qjmotor.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "racal",
+      "name": "Racal",
+      "modelCount": 0,
+      "catalogPath": "catalog/racal.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "royal-enfield",
+      "name": "Royal Enfield",
+      "modelCount": 20,
+      "catalogPath": "catalog/royal-enfield.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "rusi",
+      "name": "Rusi",
+      "modelCount": 15,
+      "catalogPath": "catalog/rusi.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "suzuki",
+      "name": "Suzuki",
+      "modelCount": 85,
+      "catalogPath": "catalog/suzuki.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "sym",
+      "name": "SYM",
+      "modelCount": 39,
+      "catalogPath": "catalog/sym.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "triumph",
+      "name": "Triumph",
+      "modelCount": 54,
+      "catalogPath": "catalog/triumph.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "tvs",
+      "name": "TVS",
+      "modelCount": 25,
+      "catalogPath": "catalog/tvs.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "vespa",
+      "name": "Vespa",
+      "modelCount": 24,
+      "catalogPath": "catalog/vespa.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "voge",
+      "name": "Voge",
+      "modelCount": 23,
+      "catalogPath": "catalog/voge.json",
+      "customEntrySupported": true
+    },
+    {
+      "id": "yamaha",
+      "name": "Yamaha",
+      "modelCount": 135,
+      "catalogPath": "catalog/yamaha.json",
+      "customEntrySupported": true
+    }
+  ]
+}

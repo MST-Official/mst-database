@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "tvs",
+  "brand": "TVS",
+  "modelCount": 25,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Naked": [
+      "Apache RTR 160",
+      "Apache RTR 160 4V",
+      "Apache RTR 180",
+      "Apache RTR 200 4V",
+      "Apache RTR 310",
+      "Raider 125",
+      "Ronin"
+    ],
+    "Sport": [
+      "Apache RR 310"
+    ],
+    "Scooter": [
+      "Callisto 110",
+      "Callisto 125",
+      "Dazz",
+      "iQube",
+      "Jupiter 110",
+      "Jupiter 125",
+      "Ntorq 125",
+      "Scooty Pep Plus",
+      "Scooty Zest",
+      "X"
+    ],
+    "Standard": [
+      "Max 125",
+      "Radeon",
+      "Sport",
+      "Star City Plus",
+      "XL100"
+    ],
+    "Underbone": [
+      "Neo XR",
+      "Rockz 125"
+    ]
+  }
+}

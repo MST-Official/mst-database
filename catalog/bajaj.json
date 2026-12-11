@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "bajaj",
+  "brand": "Bajaj",
+  "modelCount": 32,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Naked": [
+      "Pulsar 125",
+      "Pulsar 135 LS",
+      "Pulsar 150",
+      "Pulsar 180",
+      "Pulsar 220F",
+      "Pulsar N150",
+      "Pulsar N160",
+      "Pulsar N250",
+      "Pulsar NS125",
+      "Pulsar NS160",
+      "Pulsar NS200",
+      "Pulsar NS400Z",
+      "Rouser 135",
+      "Rouser 150",
+      "Rouser NS160",
+      "Rouser NS200"
+    ],
+    "Sport": [
+      "Pulsar RS200",
+      "Rouser RS200"
+    ],
+    "Touring": [
+      "Dominar 250",
+      "Dominar 400"
+    ],
+    "Cruiser": [
+      "Avenger 160",
+      "Avenger 220"
+    ],
+    "Standard": [
+      "Boxer 100",
+      "Boxer 150",
+      "CT100",
+      "CT110",
+      "CT125",
+      "Discover 100",
+      "Discover 125",
+      "Discover 150",
+      "Platina 100",
+      "Platina 110"
+    ]
+  }
+}

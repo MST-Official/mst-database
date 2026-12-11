@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "husqvarna",
+  "brand": "Husqvarna",
+  "modelCount": 32,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Naked": [
+      "Svartpilen 125",
+      "Svartpilen 200",
+      "Svartpilen 250",
+      "Svartpilen 401",
+      "Svartpilen 701",
+      "Svartpilen 801",
+      "Vitpilen 125",
+      "Vitpilen 250",
+      "Vitpilen 401",
+      "Vitpilen 701",
+      "Vitpilen 801"
+    ],
+    "Adventure": [
+      "Norden 901",
+      "Norden 901 Expedition"
+    ],
+    "Off-road": [
+      "701 Enduro",
+      "701 Supermoto",
+      "FC 250",
+      "FC 350",
+      "FC 450",
+      "FE 250",
+      "FE 350",
+      "FE 450",
+      "FE 501",
+      "FS 450",
+      "TC 50",
+      "TC 65",
+      "TC 85",
+      "TC 125",
+      "TC 250",
+      "TE 125",
+      "TE 150",
+      "TE 250",
+      "TE 300"
+    ]
+  }
+}

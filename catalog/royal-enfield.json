@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "royal-enfield",
+  "brand": "Royal Enfield",
+  "modelCount": 20,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Classic": [
+      "Bullet 350",
+      "Bullet 500",
+      "Classic 350",
+      "Classic 500",
+      "Classic 650",
+      "Continental GT 535",
+      "Continental GT 650",
+      "Guerrilla 450",
+      "Hunter 350",
+      "Interceptor 650"
+    ],
+    "Cruiser": [
+      "Meteor 350",
+      "Shotgun 650",
+      "Super Meteor 650",
+      "Thunderbird 350",
+      "Thunderbird 500"
+    ],
+    "Adventure": [
+      "Bear 650",
+      "Himalayan 411",
+      "Himalayan 450",
+      "Scram 411",
+      "Scram 440"
+    ]
+  }
+}

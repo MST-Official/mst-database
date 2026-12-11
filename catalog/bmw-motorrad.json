@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "bmw-motorrad",
+  "brand": "BMW Motorrad",
+  "modelCount": 60,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "F 650 GS",
+      "F 700 GS",
+      "F 750 GS",
+      "F 800 GS",
+      "F 800 GS Adventure",
+      "F 850 GS",
+      "F 850 GS Adventure",
+      "F 900 GS",
+      "F 900 GS Adventure",
+      "G 310 GS",
+      "G 650 GS",
+      "M 1000 XR",
+      "R 1200 GS",
+      "R 1200 GS Adventure",
+      "R 1250 GS",
+      "R 1250 GS Adventure",
+      "R 1300 GS",
+      "R 1300 GS Adventure",
+      "S 1000 XR"
+    ],
+    "Naked": [
+      "F 800 R",
+      "F 900 R",
+      "G 310 R",
+      "K 1300 R",
+      "M 1000 R",
+      "R 1200 R",
+      "R 1250 R",
+      "S 1000 R"
+    ],
+    "Sport": [
+      "HP4",
+      "K 1300 S",
+      "M 1000 RR",
+      "R 1200 RS",
+      "R 1250 RS",
+      "S 1000 RR"
+    ],
+    "Touring": [
+      "F 800 GT",
+      "F 900 XR",
+      "K 1600 B",
+      "K 1600 Grand America",
+      "K 1600 GT",
+      "K 1600 GTL",
+      "R 1200 RT",
+      "R 1250 RT"
+    ],
+    "Classic": [
+      "R 12 nineT",
+      "R nineT",
+      "R nineT Pure",
+      "R nineT Racer",
+      "R nineT Scrambler",
+      "R nineT Urban GS"
+    ],
+    "Cruiser": [
+      "R 12",
+      "R 18",
+      "R 18 B",
+      "R 18 Classic",
+      "R 18 Transcontinental"
+    ],
+    "Scooter": [
+      "C 400 GT",
+      "C 400 X",
+      "C 600 Sport",
+      "C 650 GT",
+      "C 650 Sport",
+      "C Evolution",
+      "CE 02",
+      "CE 04"
+    ]
+  }
+}

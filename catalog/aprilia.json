@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "aprilia",
+  "brand": "Aprilia",
+  "modelCount": 23,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "Caponord 1200",
+      "Tuareg 660"
+    ],
+    "Sport": [
+      "RS 125",
+      "RS 250",
+      "RS 457",
+      "RS 660",
+      "RS4 125",
+      "RSV4",
+      "RSV4 Factory"
+    ],
+    "Naked": [
+      "Dorsoduro 750",
+      "Dorsoduro 900",
+      "Shiver 750",
+      "Shiver 900",
+      "Tuono 125",
+      "Tuono 457",
+      "Tuono 660",
+      "Tuono V4"
+    ],
+    "Scooter": [
+      "SR 125",
+      "SR 150",
+      "SR 160",
+      "SR GT 125",
+      "SR GT 200",
+      "SXR 160"
+    ]
+  }
+}

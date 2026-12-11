@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "ducati",
+  "brand": "Ducati",
+  "modelCount": 51,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "DesertX",
+      "DesertX Rally",
+      "Multistrada 950",
+      "Multistrada 1200",
+      "Multistrada 1260",
+      "Multistrada V2",
+      "Multistrada V4",
+      "Multistrada V4 Pikes Peak",
+      "Multistrada V4 Rally",
+      "Multistrada V4 S"
+    ],
+    "Naked": [
+      "Monster 696",
+      "Monster 796",
+      "Monster 797",
+      "Monster 821",
+      "Monster 937",
+      "Monster 1100",
+      "Monster 1200",
+      "Streetfighter 848",
+      "Streetfighter 1098",
+      "Streetfighter V2",
+      "Streetfighter V4"
+    ],
+    "Sport": [
+      "848 EVO",
+      "899 Panigale",
+      "959 Panigale",
+      "1098",
+      "1198",
+      "1199 Panigale",
+      "1299 Panigale",
+      "Panigale V2",
+      "Panigale V4",
+      "Panigale V4 R",
+      "Panigale V4 S",
+      "SuperSport",
+      "SuperSport 950"
+    ],
+    "Classic": [
+      "Scrambler 1100",
+      "Scrambler Cafe Racer",
+      "Scrambler Desert Sled",
+      "Scrambler Full Throttle",
+      "Scrambler Icon",
+      "Scrambler Nightshift",
+      "Scrambler Sixty2"
+    ],
+    "Cruiser": [
+      "Diavel",
+      "Diavel 1260",
+      "Diavel V4",
+      "XDiavel",
+      "XDiavel S"
+    ],
+    "Off-road": [
+      "Hypermotard 698 Mono",
+      "Hypermotard 796",
+      "Hypermotard 821",
+      "Hypermotard 939",
+      "Hypermotard 950"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "moto-guzzi",
+  "brand": "Moto Guzzi",
+  "modelCount": 22,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Classic": [
+      "Bellagio",
+      "Griso 1200",
+      "V7 Classic",
+      "V7 II",
+      "V7 III",
+      "V7 Racer",
+      "V7 Special",
+      "V7 Stone",
+      "V9 Bobber",
+      "V9 Roamer"
+    ],
+    "Adventure": [
+      "Stelvio",
+      "Stelvio 1200",
+      "V85 Strada",
+      "V85 TT",
+      "V85 TT Travel"
+    ],
+    "Touring": [
+      "MGX-21",
+      "Norge 1200",
+      "V100 Mandello",
+      "V100 Mandello S"
+    ],
+    "Cruiser": [
+      "Audace",
+      "California 1400",
+      "Eldorado"
+    ]
+  }
+}

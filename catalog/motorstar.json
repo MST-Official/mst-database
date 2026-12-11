@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "motorstar",
+  "brand": "MotorStar",
+  "modelCount": 25,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "Xplorer 200R",
+      "Xplorer 250R",
+      "Xplorer 250X",
+      "Xplorer Z200",
+      "Xplorer Z250"
+    ],
+    "Scooter": [
+      "Easyride 125",
+      "Easyride 150",
+      "Easyride 150ADV",
+      "Easyride 150N",
+      "Easyride 150R",
+      "Elite 350i",
+      "Viber 125"
+    ],
+    "Underbone": [
+      "Zest 110",
+      "Zest X110",
+      "Zest X125"
+    ],
+    "Standard": [
+      "Cafe 400",
+      "Star-X 125",
+      "Star-X 155",
+      "Star-X 175"
+    ],
+    "Cruiser": [
+      "Magnum 250"
+    ],
+    "Sport": [
+      "Xplorer Z200S"
+    ],
+    "Off-road": [
+      "Moto R155",
+      "Moto R175",
+      "MSX 125",
+      "MSX 150"
+    ]
+  }
+}

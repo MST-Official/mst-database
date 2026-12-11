@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "keeway",
+  "brand": "Keeway",
+  "modelCount": 33,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Cruiser": [
+      "Benda V302C",
+      "K-Light 202",
+      "K-Light 250V",
+      "Patagonian Eagle 250",
+      "Superlight 125",
+      "Superlight 200",
+      "V302C"
+    ],
+    "Classic": [
+      "Cafe Racer 152",
+      "CR152",
+      "SR125",
+      "SR250"
+    ],
+    "Naked": [
+      "RKF 125",
+      "RKF 150",
+      "RKF 250",
+      "RKS 125",
+      "RKS 150",
+      "RKS 200",
+      "RKV 125",
+      "RKV 150",
+      "RKV 200"
+    ],
+    "Adventure": [
+      "TX125",
+      "TX150",
+      "TX200",
+      "TX450"
+    ],
+    "Scooter": [
+      "Cityblade 125",
+      "Cityblade 150",
+      "Fact 125",
+      "Like 125",
+      "Versilia 150",
+      "Vieste 125",
+      "Vieste 300"
+    ],
+    "Standard": [
+      "RCS 125",
+      "RCS 150"
+    ]
+  }
+}

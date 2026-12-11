@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "sym",
+  "brand": "SYM",
+  "modelCount": 39,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Scooter": [
+      "ADX 125",
+      "ADX 300",
+      "Cruisym 125",
+      "Cruisym 300",
+      "Cruisym 400",
+      "DRG 158",
+      "Fiddle 125",
+      "Fiddle 150",
+      "FNX 125",
+      "Husky 150",
+      "Jet 4 125",
+      "Jet 4 150",
+      "Jet 14 125",
+      "Jet 14 200",
+      "Jet X 125",
+      "Jet X 150",
+      "Jet X 150i",
+      "Joymax 250",
+      "Joymax 300",
+      "Joymax Z 300",
+      "Joyride 125",
+      "Joyride 200",
+      "Joyride 300",
+      "Maxsym 400",
+      "Maxsym 600",
+      "Maxsym TL 500",
+      "Maxsym TL 508",
+      "Mio 50",
+      "Mio 100",
+      "Mio 115"
+    ],
+    "Underbone": [
+      "Bonus 110",
+      "Bonus X",
+      "Magic 110",
+      "VF3i 185"
+    ],
+    "Standard": [
+      "NH-T 125",
+      "NH-T 200",
+      "Wolf 125",
+      "Wolf 150",
+      "Wolf 250"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "kove",
+  "brand": "Kove",
+  "modelCount": 11,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "450 Rally",
+      "510X",
+      "525X",
+      "800X",
+      "800X Pro",
+      "800X Rally"
+    ],
+    "Sport": [
+      "321RR",
+      "450RR"
+    ],
+    "Naked": [
+      "321R"
+    ],
+    "Off-road": [
+      "MX250",
+      "MX450"
+    ]
+  }
+}

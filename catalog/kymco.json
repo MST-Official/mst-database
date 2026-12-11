@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "kymco",
+  "brand": "Kymco",
+  "modelCount": 34,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Scooter": [
+      "Agility 50",
+      "Agility 125",
+      "Agility 150",
+      "Agility 200i",
+      "AK 550",
+      "AK 550 Premium",
+      "Dink R 150",
+      "Downtown 125i",
+      "Downtown 200i",
+      "Downtown 300i",
+      "Downtown 350i",
+      "DTX 360",
+      "KRV 180",
+      "KRV Moto 180",
+      "Like 125",
+      "Like 150i",
+      "Like 150i Noodoe",
+      "Like 200i",
+      "People 125",
+      "People GT 300i",
+      "People S 125",
+      "People S 150",
+      "Skytown 150",
+      "Super 8 125",
+      "Super 8 150",
+      "Super 8 150X",
+      "Visar 110",
+      "X-Town 300i",
+      "Xciting 300",
+      "Xciting 400i",
+      "Xciting S 400i",
+      "Xciting VS 400"
+    ],
+    "Standard": [
+      "KTR 125",
+      "KTR 150"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "triumph",
+  "brand": "Triumph",
+  "modelCount": 54,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "Tiger 800",
+      "Tiger 800 XC",
+      "Tiger 800 XR",
+      "Tiger 850 Sport",
+      "Tiger 900",
+      "Tiger 900 GT",
+      "Tiger 900 Rally",
+      "Tiger 1200",
+      "Tiger Explorer",
+      "Tiger Sport 660",
+      "Tiger Sport 800",
+      "Tiger Sport 1050"
+    ],
+    "Naked": [
+      "Speed 400",
+      "Speed Triple 1050",
+      "Speed Triple 1200 RS",
+      "Street Triple 675",
+      "Street Triple 765",
+      "Street Triple R",
+      "Street Triple RS",
+      "Trident 660"
+    ],
+    "Sport": [
+      "Daytona 660",
+      "Daytona 675",
+      "Daytona 675R",
+      "Daytona Moto2 765",
+      "Speed Triple 1200 RR"
+    ],
+    "Classic": [
+      "Bonneville 865",
+      "Bonneville T100",
+      "Bonneville T120",
+      "Scrambler 400 X",
+      "Scrambler 900",
+      "Scrambler 1200 X",
+      "Scrambler 1200 XC",
+      "Scrambler 1200 XE",
+      "Speed Twin 900",
+      "Speed Twin 1200",
+      "Street Cup",
+      "Street Scrambler",
+      "Street Twin",
+      "Thruxton 900",
+      "Thruxton 1200",
+      "Thruxton RS"
+    ],
+    "Cruiser": [
+      "America",
+      "Bonneville Bobber",
+      "Bonneville Speedmaster",
+      "Rocket 3 GT",
+      "Rocket 3 R",
+      "Rocket III",
+      "Thunderbird"
+    ],
+    "Touring": [
+      "Sprint GT",
+      "Trophy SE"
+    ],
+    "Off-road": [
+      "TF 250-E",
+      "TF 250-X",
+      "TF 450-E",
+      "TF 450-RC"
+    ]
+  }
+}

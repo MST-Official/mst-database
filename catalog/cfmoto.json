@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "cfmoto",
+  "brand": "CFMOTO",
+  "modelCount": 29,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "450MT",
+      "650MT",
+      "700MT",
+      "800MT",
+      "800MT Explore",
+      "800MT-X"
+    ],
+    "Naked": [
+      "150NK",
+      "250NK",
+      "300NK",
+      "400NK",
+      "450NK",
+      "650NK",
+      "800NK"
+    ],
+    "Sport": [
+      "250SR",
+      "300SR",
+      "450SR",
+      "450SR-S",
+      "500SR VOOM",
+      "675SR-R"
+    ],
+    "Touring": [
+      "400GT",
+      "650GT",
+      "1250TR-G"
+    ],
+    "Classic": [
+      "300CL-X",
+      "700CL-X Adventure",
+      "700CL-X Heritage",
+      "700CL-X Sport"
+    ],
+    "Cruiser": [
+      "250CL-C",
+      "450CL-C"
+    ],
+    "Scooter": [
+      "150SC"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "voge",
+  "brand": "Voge",
+  "modelCount": 23,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "300DS",
+      "500DS",
+      "500DSX",
+      "525DSX",
+      "650DS",
+      "650DSX",
+      "900DSX"
+    ],
+    "Naked": [
+      "125R",
+      "300R",
+      "500R",
+      "525R",
+      "625R"
+    ],
+    "Sport": [
+      "300RR",
+      "525RR",
+      "660RR"
+    ],
+    "Classic": [
+      "300AC",
+      "500AC",
+      "525ACX"
+    ],
+    "Scooter": [
+      "SR1",
+      "SR2",
+      "SR3",
+      "SR4 Max"
+    ],
+    "Off-road": [
+      "300 Rally"
+    ]
+  }
+}

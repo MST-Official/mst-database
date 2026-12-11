@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "qjmotor",
+  "brand": "QJMotor",
+  "modelCount": 26,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "SRT 300",
+      "SRT 550",
+      "SRT 700",
+      "SRT 750",
+      "SRT 800",
+      "SRT 900 SX"
+    ],
+    "Naked": [
+      "SRK 125",
+      "SRK 250",
+      "SRK 400",
+      "SRK 550",
+      "SRK 600",
+      "SRK 700",
+      "SRK 800"
+    ],
+    "Sport": [
+      "SRK 250 RR",
+      "SRK 400 RR",
+      "SRK 600 RR",
+      "SRK 800 RR"
+    ],
+    "Cruiser": [
+      "SRV 125",
+      "SRV 300",
+      "SRV 400",
+      "SRV 550",
+      "SRV 600",
+      "SRV 700"
+    ],
+    "Scooter": [
+      "ATR 160",
+      "Fort 4.0",
+      "Fort 350"
+    ]
+  }
+}

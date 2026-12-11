@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "brandId": "kawasaki",
+  "brand": "Kawasaki",
+  "modelCount": 90,
+  "verificationStatus": "partial",
+  "historicalCoverageComplete": false,
+  "categories": {
+    "Adventure": [
+      "KLR650",
+      "Versys 650",
+      "Versys 1000",
+      "Versys 1100",
+      "Versys-X 250",
+      "Versys-X 300"
+    ],
+    "Sport": [
+      "Ninja 7 Hybrid",
+      "Ninja 250",
+      "Ninja 250SL",
+      "Ninja 300",
+      "Ninja 400",
+      "Ninja 500",
+      "Ninja 650",
+      "Ninja e-1",
+      "Ninja H2",
+      "Ninja H2R",
+      "Ninja ZX-4R",
+      "Ninja ZX-4RR",
+      "Ninja ZX-6R",
+      "Ninja ZX-10R",
+      "Ninja ZX-10RR",
+      "Ninja ZX-14R",
+      "Ninja ZX-25R"
+    ],
+    "Naked": [
+      "ER-6n",
+      "Z e-1",
+      "Z H2",
+      "Z7 Hybrid",
+      "Z125 Pro",
+      "Z250",
+      "Z250SL",
+      "Z300",
+      "Z400",
+      "Z500",
+      "Z650",
+      "Z750",
+      "Z800",
+      "Z900",
+      "Z1000"
+    ],
+    "Cruiser": [
+      "Eliminator 400",
+      "Eliminator 450",
+      "Vulcan 900",
+      "Vulcan 1700",
+      "Vulcan S"
+    ],
+    "Classic": [
+      "Meguro K3",
+      "W175",
+      "W230",
+      "W250",
+      "W800",
+      "Z650RS",
+      "Z900RS",
+      "Z900RS Cafe"
+    ],
+    "Touring": [
+      "1400GTR",
+      "Concours 14",
+      "Ninja 1000",
+      "Ninja 1000SX",
+      "Ninja 1100SX",
+      "Ninja H2 SX"
+    ],
+    "Underbone": [
+      "Edge 115",
+      "Fury 125",
+      "Kaze",
+      "Rouser Fury"
+    ],
+    "Standard": [
+      "Barako 175",
+      "Barako II",
+      "Barako III",
+      "Dominar 400",
+      "Rouser 135",
+      "Rouser NS160",
+      "Rouser NS200",
+      "Rouser RS200"
+    ],
+    "Scooter": [
+      "J125",
+      "J300"
+    ],
+    "Off-road": [
+      "D-Tracker 150",
+      "D-Tracker 250",
+      "KLX110",
+      "KLX140",
+      "KLX150",
+      "KLX150BF",
+      "KLX230",
+      "KLX230SM",
+      "KLX250",
+      "KLX300",
+      "KLX300SM",
+      "KX65",
+      "KX85",
+      "KX100",
+      "KX112",
+      "KX250",
+      "KX250X",
+      "KX450",
+      "KX450X"
+    ]
+  }
+}
