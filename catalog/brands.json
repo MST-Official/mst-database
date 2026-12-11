@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "databaseVersion": "1.0.0",
-  "brandCount": 28,
-  "modelCount": 1173,
+  "databaseVersion": "1.0.1",
+  "brandCount": 25,
+  "modelCount": 1133,
   "brands": [
     {
       "id": "aprilia",
@@ -117,13 +117,6 @@
       "customEntrySupported": true
     },
     {
-      "id": "motorstar",
-      "name": "MotorStar",
-      "modelCount": 25,
-      "catalogPath": "catalog/motorstar.json",
-      "customEntrySupported": true
-    },
-    {
       "id": "qjmotor",
       "name": "QJMotor",
       "modelCount": 26,
@@ -131,24 +124,10 @@
       "customEntrySupported": true
     },
     {
-      "id": "racal",
-      "name": "Racal",
-      "modelCount": 0,
-      "catalogPath": "catalog/racal.json",
-      "customEntrySupported": true
-    },
-    {
       "id": "royal-enfield",
       "name": "Royal Enfield",
       "modelCount": 20,
       "catalogPath": "catalog/royal-enfield.json",
-      "customEntrySupported": true
-    },
-    {
-      "id": "rusi",
-      "name": "Rusi",
-      "modelCount": 15,
-      "catalogPath": "catalog/rusi.json",
       "customEntrySupported": true
     },
     {

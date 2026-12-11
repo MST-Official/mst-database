@@ -1,13 +1,13 @@
 {
   "name": "MST Manufacturer Database",
   "schemaVersion": 1,
-  "databaseVersion": "1.0.0",
+  "databaseVersion": "1.0.1",
   "publishedDate": "2026-12-11",
   "targetYearStart": 2010,
   "targetYearEnd": 2026,
   "historicalCoverageComplete": false,
-  "brandCount": 28,
-  "catalogModelCount": 1173,
+  "brandCount": 25,
+  "catalogModelCount": 1133,
   "verifiedMaintenanceScheduleCount": 0,
   "brandIndex": "catalog/brands.json",
   "maintenanceIndex": "maintenance/index.json",
@@ -15,152 +15,137 @@
     {
       "path": "catalog/aprilia.json",
       "bytes": 731,
-      "sha256": "861f995757ee8e0cb02471f53c9add8a4df150624dd20fa0e7ef3ecd3a1b3220"
+      "sha256": "d8383b5c2bf2a1f4ac84d5c68ed3549926f3ff8d489a20a71e9e78c3d8bc3ca5"
     },
     {
       "path": "catalog/bajaj.json",
       "bytes": 984,
-      "sha256": "fbea49c0dcf5b3d3bdc623d5c097f8669791833c4c50f3f11ba9b38b37757569"
+      "sha256": "9f81190c14ab83073f12ca4d380e7e70c2f98eeb79b55bf4298c76530a37878d"
     },
     {
       "path": "catalog/benelli.json",
       "bytes": 837,
-      "sha256": "7def7994e8f5394e89265ecb6424253ba101c7b91f79064f859104869d9df4c4"
+      "sha256": "9e6b1aa65072c69db079fa341e661a90ab2d7373603dda606b434b3425f8bcf9"
     },
     {
       "path": "catalog/bmw-motorrad.json",
       "bytes": 1583,
-      "sha256": "cf5d6ca3b5dabeb3a4c9a2a39a432cd4769bf6bb4bd9a984aa331bcbb430931c"
+      "sha256": "6f2a8f09b63730d3b61f2399c5732025cdbd9819e5048b2499ca06fd550d9b1a"
     },
     {
       "path": "catalog/cfmoto.json",
       "bytes": 868,
-      "sha256": "c3d5f374db562d341659eb85aa5654d77925a51068494aabe8d14ce8a9d63101"
+      "sha256": "503a9bc482cae840845056aaadf1627a3556a9074d43cc26269a19610c61713a"
     },
     {
       "path": "catalog/ducati.json",
       "bytes": 1551,
-      "sha256": "6a31cb7ac9b891f3e0d860e862fa9f03c549edca7fa26d28f76562b58ffddf57"
+      "sha256": "c1ff8336052169bffa6610b079e1c4e89d768788eff1a1930841edfc968dac4d"
     },
     {
       "path": "catalog/fantic.json",
       "bytes": 813,
-      "sha256": "60e6890a4bd4230fcfcfcd5a331098a9f0807a2abbf8833d9d6e17356a7bbb46"
+      "sha256": "b042a626742a19caee7098d5e7d88837e76e78d2ee4ba9b4ed48a251e327cd8c"
     },
     {
       "path": "catalog/harley-davidson.json",
       "bytes": 1228,
-      "sha256": "be3f0c92bf1bf5665e2ae15d378596c0284559bdbdb3699f51a92cba4c3ecc37"
+      "sha256": "51d22d64320855bc16236c8d7e89a58513491d0f4f2e932e48d46e9560c23be9"
     },
     {
       "path": "catalog/honda.json",
       "bytes": 3058,
-      "sha256": "75f972715c0e06401a01ae2e3509be24681a9f1712259bfb6b9a57080ff47479"
+      "sha256": "e3da6e3ff5f1837a08f4c002c5bb6c0d6323da976e5a59691c01e742bbbe2245"
     },
     {
       "path": "catalog/husqvarna.json",
       "bytes": 908,
-      "sha256": "5fe13dc9e3044a272755e1c85ce0f38a4961d76197e1cb50422735c848cc1831"
+      "sha256": "a089622730b02cfa4702b5b372b9ac3b4ad4cb949c7fe795f3040f1de81e34fa"
     },
     {
       "path": "catalog/kawasaki.json",
       "bytes": 2085,
-      "sha256": "1e01ee172f573f16a64c30bb401919ebb77dab85e648440024ffaec45ec8fef9"
+      "sha256": "1c538763667a40893fd24bda84ced9bab25ed15376c7e11be176a4edcdd4883b"
     },
     {
       "path": "catalog/keeway.json",
       "bytes": 971,
-      "sha256": "3734c04cb867ba1ad0da34f6a4ea399ac17a46ce900bb128e4fe91ed93c1d42e"
+      "sha256": "2ed1889159e6c73d83f11d17fc06a69bc0b787755f65026bd5f9f5b6f4b60274"
     },
     {
       "path": "catalog/kove.json",
       "bytes": 475,
-      "sha256": "f0fd01cfbe9486e110be840d516fe73d6dd0b9e57afac2da9e23cc0123690423"
+      "sha256": "0f98538a6b681bd523dafd0d3e838ad9d32e7d39335a2d89844697706d9ae7c2"
     },
     {
       "path": "catalog/ktm.json",
       "bytes": 1497,
-      "sha256": "3fd6292d368795c28541793c84df86beb7a81fd33f3b84072a3778dbc8a9e9c7"
+      "sha256": "4226eed701c6e732b4da08e1cd3a64c6a24dc2f57e0eae679889558b2c92f7d2"
     },
     {
       "path": "catalog/kymco.json",
       "bytes": 972,
-      "sha256": "5d5b386c6204c36b201cfcaeef8e2b2ce32fca32246030cbf3f52d51f34e00ad"
+      "sha256": "2fd214f114713867dfbcc520250f33687720419d293c0ad90595043269ddd016"
     },
     {
       "path": "catalog/moto-guzzi.json",
       "bytes": 741,
-      "sha256": "5f777b75a323e38954112ab2d730561d2bc474dfc9f6e759e30692d0c537b5f4"
-    },
-    {
-      "path": "catalog/motorstar.json",
-      "bytes": 899,
-      "sha256": "04db06b8d7e80a62a54281340c503c809e368ebc50e3980b9eebed735c009b56"
+      "sha256": "d52204c074bf18b90e5f9fa0c10674d27ebcf4f6735c2202e940d3e6df5d2342"
     },
     {
       "path": "catalog/qjmotor.json",
       "bytes": 789,
-      "sha256": "0f4343356a67f509a6b148b184172b1f3d9c389328785eb27ce92e7e8cde1296"
-    },
-    {
-      "path": "catalog/racal.json",
-      "bytes": 210,
-      "sha256": "35956c7f5a5047fb928accd2d919a8b3906c4bf9e781a511f75cb31dd7150444"
+      "sha256": "c3a57e9327ca3dd0fe4dbfbfd12b99d17d56d9dea565b1419ad08ea0a06a9b76"
     },
     {
       "path": "catalog/royal-enfield.json",
       "bytes": 746,
-      "sha256": "5f6a5ede5b29b85e30fca24c0f049221b03b676f90f23c940781013eb9268cf5"
-    },
-    {
-      "path": "catalog/rusi.json",
-      "bytes": 643,
-      "sha256": "3158090a6a9f8aaeec37ccc6d878cb915267aee83254f5dda75de706beecb1bf"
+      "sha256": "6f3ef8c3ebe1eda6b44c0fecb7e496f75940fd89507eb6e44677d4c8ef725118"
     },
     {
       "path": "catalog/suzuki.json",
       "bytes": 2124,
-      "sha256": "2d5cce27cdc96ea999435c4f58908213e64231c188a2e1efb7da958f34180d89"
+      "sha256": "512d70cde672ca789d6f8c362f3e0ac23cdb9a52be33d6312bdb8cfe57bee363"
     },
     {
       "path": "catalog/sym.json",
       "bytes": 1031,
-      "sha256": "81a3336a8ea3f7fc8a25b7f8854cb6b29c11753e36d385a21959d5c34da15b2f"
+      "sha256": "d355693c85341aa7b16d70d301689e606ccab5834c3ac2188dc01ddf9ffe693e"
     },
     {
       "path": "catalog/triumph.json",
       "bytes": 1627,
-      "sha256": "46858c113a3c29bcd89b4be4c41d09a036ec14694698cfd9957663302ef29125"
+      "sha256": "fca25438dd7113b0092fe1dd07c9ac0169408294d96be8ea8b93d9ee166206ed"
     },
     {
       "path": "catalog/tvs.json",
       "bytes": 820,
-      "sha256": "43b5db2f9fa882aa1f53ffb392f4f86213dda16e911b4a936d77911eb1c26645"
+      "sha256": "d20df31be5cb6e3821abac66f1ea1a7a197f15959721651869833d9990c16f12"
     },
     {
       "path": "catalog/vespa.json",
       "bytes": 694,
-      "sha256": "1a2a2700c317c840c5e2e850ccae0a184220706997d739701eab14be08a54c4a"
+      "sha256": "2d135f15af021839101b505eb5d4feaff69521404e2d050129f5bc1af9a63cc3"
     },
     {
       "path": "catalog/voge.json",
       "bytes": 693,
-      "sha256": "0a959ad9e9df2cf9299193c07684c5498251a7cd8acae559c2af429c3755c225"
+      "sha256": "8c52ebf778bbcee5f6f0f564d6c0f38723659117190e4a78b9434feb41863712"
     },
     {
       "path": "catalog/yamaha.json",
       "bytes": 2865,
-      "sha256": "f9fb1dbbf892259af2791ccacf495f5438cd4201bc009f213c8032911c347a23"
+      "sha256": "66f086fa089145e1811def4c9e6ce5a9f32b4abe7ddd306fabe0421f8a344cfd"
     },
     {
       "path": "catalog/brands.json",
-      "bytes": 4706,
-      "sha256": "7f3670002a33bc98438c3b9293a735046b56c72705b737c01962ff77405c5adb"
+      "bytes": 4221,
+      "sha256": "1790f3b73e9c7a838bc0549a684509275cb7b019b4543d7bd43a608b6e7f1e09"
     },
     {
       "path": "maintenance/index.json",
       "bytes": 107,
-      "sha256": "f160bca546774821ebf6cfdf4171acf53b1c4a7bea6098dee664176f95e2e784"
+      "sha256": "37f189e9745f92b2f549c01a47ef6fa26483bd8057f490e98896dc1c4cf24fe8"
     }
   ]
 }
